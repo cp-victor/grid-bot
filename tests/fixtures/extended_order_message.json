@@ -1,0 +1,28 @@
+{
+  "type": "ORDER",
+  "data": {
+    "orders": [
+      {
+        "id": 1791181340771614723,
+        "accountId": 1791181340771614721,
+        "externalId": "12345678901234567890",
+        "market": "BTC-USD",
+        "type": "LIMIT",
+        "side": "BUY",
+        "status": "PARTIALLY_FILLED",
+        "statusReason": "NONE",
+        "price": "63460",
+        "averagePrice": "63460",
+        "qty": "0.00100",
+        "filledQty": "0.00020",
+        "reduceOnly": false,
+        "postOnly": true,
+        "createdTime": 1786663207000,
+        "updatedTime": 1786663207514,
+        "expireTime": 1789255207000
+      }
+    ]
+  },
+  "ts": 1786663207515,
+  "seq": 40
+}

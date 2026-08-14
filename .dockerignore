@@ -1,0 +1,11 @@
+.git
+.venv
+.mypy_cache
+.pytest_cache
+.ruff_cache
+.coverage
+frontend/node_modules
+frontend/dist
+var
+dashboard-preview.png
+*.log

@@ -1,0 +1,24 @@
+{
+  "type": "TRADE",
+  "data": {
+    "trades": [
+      {
+        "id": 1784963886257016832,
+        "accountId": 3017,
+        "market": "BTC-USD",
+        "orderId": 9223372036854775808,
+        "externalOrderId": "12345678901234567890",
+        "side": "BUY",
+        "price": "63460",
+        "qty": "0.00020",
+        "value": "12.692",
+        "fee": "0.003173",
+        "tradeType": "TRADE",
+        "createdTime": 1786663207514,
+        "isTaker": false
+      }
+    ]
+  },
+  "ts": 1786663207515,
+  "seq": 41
+}

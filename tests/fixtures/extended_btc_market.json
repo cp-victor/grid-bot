@@ -1,0 +1,38 @@
+{
+  "status": "OK",
+  "data": {
+    "name": "BTC-USD",
+    "type": "PERPETUAL",
+    "uiName": "BTC-USD",
+    "assetName": "BTC",
+    "assetPrecision": 5,
+    "collateralAssetName": "USD",
+    "collateralAssetPrecision": 6,
+    "active": true,
+    "status": "ACTIVE",
+    "marketStats": {
+      "lastPrice": "63472",
+      "askPrice": "63474",
+      "bidPrice": "63473",
+      "markPrice": "63467.104059375",
+      "indexPrice": "63488.8281298125",
+      "fundingRate": "0.000013",
+      "nextFundingRate": 1786669200000,
+      "openInterest": "64087882.916664",
+      "openInterestBase": "1010.76644"
+    },
+    "tradingConfig": {
+      "minOrderSize": "0.0001",
+      "minOrderSizeChange": "0.00001",
+      "minPriceChange": "1",
+      "maxMarketOrderValue": "3000000",
+      "maxLimitOrderValue": "15000000",
+      "maxPositionValue": "60000000",
+      "maxLeverage": "50.00",
+      "hourlyFundingRateCap": "0.25",
+      "maxNumOrders": "200",
+      "limitPriceCap": "0.05",
+      "limitPriceFloor": "0.05"
+    }
+  }
+}
